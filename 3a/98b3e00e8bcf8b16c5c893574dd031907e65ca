@@ -1,0 +1,19 @@
+make_release.sh
+  s_4f2b1e63a54817::t_758a21f6af2596 30-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3a98b3e00e8bcf8b16c5c893574dd031907e65ca",
+  "prompts": {},
+  "sessions": {
+    "s_4f2b1e63a54817": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f5c-4fc8-7ce2-9447-d9b64769ca6d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Alex Hall <alex.mojaki@gmail.com>"
+    }
+  }
+}
