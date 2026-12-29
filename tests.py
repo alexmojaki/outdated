@@ -66,6 +66,10 @@ class OutdatedTests(unittest.TestCase):
             self.assertEqual(check_outdated(self.package, self.version + '.0'),
                              (False, self.version))
 
+    def test_release_candidate(self):
+        with fresh_cache(), mock(utils.get_url, constantly('{"info": {"version": "1.0"}}')):
+            self.assertEqual(check_outdated(self.package, '1.0rc1'), (True, '1.0'))
+
     def test_caching(self):
         with fresh_cache():
             self.example_check()

@@ -33,7 +33,7 @@ def check_outdated(package, version, repository_url='https://pypi.python.org/pyp
     The string is formatted with the package name.
     """
 
-    from pkg_resources import parse_version
+    from packaging.version import parse as parse_version
 
     parsed_version = parse_version(version)
     latest = None
